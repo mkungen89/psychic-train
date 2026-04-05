@@ -190,7 +190,7 @@ dependencies {
 
     // Firebase Cloud Messaging for household push notifications.
     // Requires google-services.json in app/. See apps/android/README-push.md.
-    val firebaseBom = platform("com.google.firebase:firebase-bom:33.8.0")
+    val firebaseBom = platform("com.google.firebase:firebase-bom:34.11.0")
     implementation(firebaseBom)
     implementation("com.google.firebase:firebase-messaging-ktx")
 
