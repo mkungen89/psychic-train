@@ -1,0 +1,12 @@
+{
+  "name": "@openclaw/server-ops",
+  "version": "2026.4.4",
+  "private": true,
+  "description": "OpenClaw Server Ops plugin",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

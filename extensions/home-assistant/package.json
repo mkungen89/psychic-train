@@ -1,0 +1,12 @@
+{
+  "name": "@openclaw/home-assistant",
+  "version": "2026.4.4",
+  "private": true,
+  "description": "OpenClaw Home Assistant plugin",
+  "type": "module",
+  "openclaw": {
+    "extensions": [
+      "./index.ts"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "home-assistant",
+  "enabledByDefault": false,
+  "name": "Home Assistant",
+  "description": "Connect OpenClaw to a local Home Assistant instance for home status summaries and safe automations.",
+  "contracts": {
+    "tools": ["ha_get_status", "ha_call_service"]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["url", "token"],
+    "properties": {
+      "url": {
+        "type": "string",
+        "minLength": 1
+      },
+      "token": {
+        "type": "string",
+        "minLength": 1
+      },
+      "allowedDomains": {
+        "type": "array",
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "readOnly": {
+        "type": "boolean"
+      }
+    }
+  },
+  "uiHints": {
+    "url": {
+      "label": "Home Assistant URL",
+      "help": "Base URL of your Home Assistant instance, e.g. http://homeassistant.local:8123",
+      "placeholder": "http://homeassistant.local:8123"
+    },
+    "token": {
+      "label": "Long-Lived Access Token",
+      "help": "Create one under your Home Assistant profile → Security → Long-Lived Access Tokens.",
+      "sensitive": true
+    },
+    "allowedDomains": {
+      "label": "Allowed Service Domains",
+      "help": "Service domains the agent may call. Defaults to: light, switch, scene, script, cover, input_boolean, fan.",
+      "advanced": true
+    },
+    "readOnly": {
+      "label": "Read-Only Mode",
+      "help": "When enabled, the agent can read entity states but cannot call any services.",
+      "advanced": true
+    }
+  }
+}
